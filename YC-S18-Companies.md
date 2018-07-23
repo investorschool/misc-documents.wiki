@@ -2,6 +2,8 @@ List of YC S18 batch startups (updated as they make themselves publicly known).
 
 • Aalo (YC S18) - Customizable furniture made easy and affordable. aalo.co
 
+• Alpha Vantage (YC S18) -     We provide accessible & affordable APIs for financial market data. alphavantage.co
+
 • Anima (YC S18) – Automating front-end development. animaapp.com
 
 • AnnieCannons (YC S18) - A non-profit that performs software-development-as-a-service. anniecannons.org
@@ -19,6 +21,8 @@ List of YC S18 batch startups (updated as they make themselves publicly known).
 • Frey (YC S18) – Laundry and clothing care products tailored for men. livefrey.com
 
 • Grin Scooters (YC S18) - Latin America scooter rental. https://twitter.com/Grinscooters
+
+• Honeylove (YC S18) - Women's shapewear. honeylove.co
 
 • iLabService (YC S18) - Monitoring service for lab equipment. www.ilabservice.com/en
 
@@ -52,4 +56,4 @@ List of YC S18 batch startups (updated as they make themselves publicly known).
 
 • Titan (YC S18) - Build and manage investment strategies for the everyday investor. titanvest.com
 
-• Ubits (YC S18) - Corporate online training for Latin America ubits.mx 
+• Ubits (YC S18) - Corporate online training for Latin America ubits.mx
