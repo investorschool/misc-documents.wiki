@@ -6,6 +6,8 @@ List of YC S18 batch startups (updated as they make themselves publicly known).
 
 • AnnieCannons (YC S18) - A non-profit that performs software-development-as-a-service. anniecannons.org
 
+• BotMD (YC S18) - AI-powered chatbot clinical assistant for doctors living in underserved emerging markets. botmd.io
+
 • CowryWise (YC S18) - Wealth management platform for young Africans. cowrywise.com
 
 • Dinesafe (YC S18) - Crowdsourcing food poisoning reports. dinesafe.org
@@ -35,6 +37,8 @@ List of YC S18 batch startups (updated as they make themselves publicly known).
 • Optic (YC S18) – Automate tedious parts of software programming. useoptic.com
 
 • Papa (YC S18) - Connecting senior citizens to area college students. joinpapa.com
+
+• RevenueCat (YC S18) - Mobile subscription toolkit for your business. revenuecat.com
 
 • Snark AI (YC S18) – Distributed low-cost GPUs for deep learning snark.ai
 
