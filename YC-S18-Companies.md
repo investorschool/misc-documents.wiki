@@ -46,6 +46,8 @@ List of YC S18 batch startups (updated as they make themselves publicly known).
 
 • Papa (YC S18) - Connecting senior citizens to area college students. joinpapa.com
 
+• Plexus (YC S18) - AR/VR controller gloves.  http://plexus.im/
+
 • RevenueCat (YC S18) - Mobile subscription toolkit for your business. revenuecat.com
 
 • Send Reality (YC S18) - VR real estate tours. http://sendreality.com/
