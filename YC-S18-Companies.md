@@ -12,6 +12,8 @@ List of YC S18 batch startups (updated as they make themselves publicly known).
 
 • CowryWise (YC S18) - Wealth management platform for young Africans. cowrywise.com
 
+• Data Driven Bioscience (YC S18) - Cancer diagnosis 10X faster, 10X cheaper. http://datadrivenbioscience.com/
+
 • Dinesafe (YC S18) - Crowdsourcing food poisoning reports. dinesafe.org
 
 • Emptor (YC S18) -  find and hire local facilities and maintenance providers like janitors, landscapers, etc. emptor.ai
@@ -36,6 +38,8 @@ List of YC S18 batch startups (updated as they make themselves publicly known).
 
 • Momentus Space (YC 18) - in-space rockets powered by water plasma engines. http://www.momentus.space
 
+• OneGraph (YC S18) - Build API Integrations with GraphQL. https://www.onegraph.com
+
 • OpenPhone (YC S18) - Phone system for small businesses. openphone.co
 
 • Optic (YC S18) – Automate tedious parts of software programming. useoptic.com
@@ -43,6 +47,8 @@ List of YC S18 batch startups (updated as they make themselves publicly known).
 • Papa (YC S18) - Connecting senior citizens to area college students. joinpapa.com
 
 • RevenueCat (YC S18) - Mobile subscription toolkit for your business. revenuecat.com
+
+• Send Reality (YC S18) - VR real estate tours. http://sendreality.com/
 
 • Snark AI (YC S18) – Distributed low-cost GPUs for deep learning snark.ai
 
@@ -56,4 +62,4 @@ List of YC S18 batch startups (updated as they make themselves publicly known).
 
 • Titan (YC S18) - Build and manage investment strategies for the everyday investor. titanvest.com
 
-• Ubits (YC S18) - Corporate online training for Latin America ubits.mx
+• Ubits (YC S18) - Corporate online training for Latin America ubits.mx 
