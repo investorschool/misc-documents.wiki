@@ -52,6 +52,8 @@ List of YC S18 batch startups (updated as they make themselves publicly known).
 
 • RevenueCat (YC S18) - Mobile subscription toolkit for your business. revenuecat.com
 
+• Seattle Food Tech (YC S18) - vegan chicken. https://www.seattlefoodtech.com
+
 • Send Reality (YC S18) - VR real estate tours. http://sendreality.com/
 
 • Snark AI (YC S18) – Distributed low-cost GPUs for deep learning snark.ai
@@ -66,4 +68,4 @@ List of YC S18 batch startups (updated as they make themselves publicly known).
 
 • Titan (YC S18) - Build and manage investment strategies for the everyday investor. titanvest.com
 
-• Ubits (YC S18) - Corporate online training for Latin America ubits.mx 
+• Ubits (YC S18) - Corporate online training for Latin America ubits.mx
