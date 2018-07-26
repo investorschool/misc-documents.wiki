@@ -46,6 +46,8 @@ List of YC S18 batch startups (updated as they make themselves publicly known).
 
 • Optic (YC S18) – Automate tedious parts of software programming. useoptic.com
 
+• Outvote (YC S18) - Political app for Democrats to remind their friends to register and vote. https://www.outvote.io
+
 • Papa (YC S18) - Connecting senior citizens to area college students. joinpapa.com
 
 • Plexus (YC S18) - AR/VR controller gloves.  http://plexus.im/
