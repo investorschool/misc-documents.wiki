@@ -1,3 +1,5 @@
+-- DEPRECATED AS OF 26 July 2018 -- Updated list now at: https://github.com/investorschool/misc-documents/blob/master/ycs18.md  
+ 
 List of YC S18 batch startups (updated as they make themselves publicly known).
 
 • Aalo (YC S18) - Customizable furniture made easy and affordable. aalo.co
